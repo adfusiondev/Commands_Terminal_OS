@@ -1,0 +1,23 @@
+{
+  "editor.fontFamily": "'IBM Plex Sans Arabic', 'JetBrains Mono', Menlo, monospace",
+  "editor.rulers": [100],
+  "editor.wordWrap": "on",
+  "files.encoding": "utf8",
+  "files.eol": "\n",
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": false
+  },
+  "[css]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": false
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": false
+  },
+  "liveServer.settings.port": 8080,
+  "liveServer.settings.root": "/terminal-commands"
+}

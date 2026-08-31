@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>مرجع أوامر الطرفية — macOS</title>
+<meta name="description" content="مرجع عربي احترافي لأوامر macOS Terminal — شروحات بالعربية وأوامر جاهزة للنسخ بالإنجليزية." />
+
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ============ Top bar ============ -->
+<header class="topbar">
+  <button class="menu-btn" id="menuBtn" aria-label="فتح قائمة التنقل" aria-expanded="false">☰</button>
+  <a class="brand" href="#top">
+    <span class="brand-mark" aria-hidden="true">&gt;_</span>
+    <span>مرجع الطرفية<span class="brand-sub mono">macOS</span></span>
+  </a>
+  <div class="topbar-spacer"></div>
+  <span class="stage-chip">المرحلة <b>2</b> — تطبيق Electron</span>
+</header>
+
+<div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+<div class="layout" id="top">
+
+  <!-- ============ Sidebar ============ -->
+  <aside class="sidebar" id="sidebar" aria-label="التنقل بين الأوامر">
+    <div class="search-wrap">
+      <span class="search-icon" aria-hidden="true">⌕</span>
+      <input type="search" id="search" placeholder="ابحث عن أمر… (mkdir, git)" autocomplete="off" />
+      <span class="search-kbd" aria-hidden="true">/</span>
+    </div>
+    <div class="search-count" id="searchCount"></div>
+
+    <nav id="sideNav"><!-- rendered by JS --></nav>
+
+    <div class="sidebar-footer">
+      المرحلة القادمة: أقسام إضافية (شبكات، Homebrew، نصوص برمجية)
+      مع مفضلة، سجل نسخ، بحث متقدم، ووضع فاتح.
+    </div>
+  </aside>
+
+  <!-- ============ Main ============ -->
+  <main class="main" id="main">
+
+    <div class="page-head">
+      <div class="crumb mono">docs<span class="sep">/</span>terminal-commands<span class="sep">/</span><span class="here">index</span></div>
+      <h1 class="page-title">مرجع أوامر الطرفية على macOS</h1>
+      <p class="page-desc">
+        دليل مرجعي عملي لأهم أوامر سطر الأوامر (Terminal) في نظام macOS.
+        الشرح بالعربية، والأوامر بالإنجليزية وجاهزة للنسخ بضغطة زر — صُمم ليكون نقطة انطلاق قابلة للتوسع مرحلة بمرحلة.
+      </p>
+      <div class="page-meta" id="pageMeta"></div>
+
+      <div class="hero-terminal" aria-hidden="true">
+        <div class="bar"><i></i><i></i><i></i><span>zsh — Terminal</span></div>
+        <div class="body">
+<span class="p">$</span> <span class="c">mkdir MyProjects &amp;&amp; cd MyProjects</span><br>
+<span class="p">$</span> <span class="c">touch index.html &amp;&amp; open .</span><br>
+<span class="tok-comment"># ابدأ بالتنقل من القائمة الجانبية ↓</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="empty-state" id="emptyState">
+      <div class="big">⌕</div>
+      <p>لا توجد نتائج مطابقة. جرّب كلمة أخرى مثل <code>mkdir</code> أو <code>git</code>.</p>
+    </div>
+
+    <!-- sections rendered by JS -->
+    <div id="sections"></div>
+
+    <footer class="footer">
+      <span>مرجع الطرفية — تطبيق سطح مكتب (المرحلة 2) · الشرح بالعربية والأوامر بالإنجليزية</span>
+      <span class="mono">stage 2 / electron · v0.2</span>
+    </footer>
+  </main>
+
+  <!-- ============ TOC ============ -->
+  <aside class="toc" id="toc" aria-label="في هذه الصفحة">
+    <div class="toc-title">في هذه الصفحة</div>
+    <div id="tocBody"><!-- rendered by JS --></div>
+  </aside>
+</div>
+
+<button class="to-top" id="toTop" aria-label="العودة إلى الأعلى">↑</button>
+
+<script src="commands.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

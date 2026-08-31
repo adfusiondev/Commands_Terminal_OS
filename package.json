@@ -1,0 +1,20 @@
+{
+  "name": "terminal-reference",
+  "productName": "Terminal Reference",
+  "version": "0.2.0",
+  "description": "مرجع الطرفية — مرجع أوامر عربي لـ macOS Terminal",
+  "main": "main.js",
+  "author": "mac",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-packager . Terminal_Reference --platform=darwin --arch=x64 --out=release --overwrite --ignore='(^|/)(release|\\.git|\\.vscode|\\.opencode)' --ignore='\\.DS_Store'"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-packager": "^17.1.2"
+  },
+  "allowScripts": {
+    "electron@31.7.7": true
+  }
+}

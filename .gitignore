@@ -1,0 +1,61 @@
+# macOS
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+
+# Node / Electron (المرحلة 2)
+node_modules/
+dist/
+out/
+release/
+package-lock.json
+npm-debug.log*
+yarn-error.log*
+
+# بيئات ومحررات
+.vscode/*.local
+.idea/
+*.swp
+*.swo
+*.suo
+.ropeproject/
+
+# سجلات وملفات مؤقتة
+*.log
+tmp/
+.cache/
+
+# ---- الأسرار والحساسات (المرحلة الأخيرة: git) ----
+# ملفات البيئة
+.env
+.env.*
+!.env.example
+
+# المفاتيح والشهادات والرموز
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.jks
+*.keystore
+
+# الرموز/التوكنات العامة (حماية تحسباً)
+*access_token*
+*refresh_token*
+*session_token*
+*id_rsa*
+*id_dsa*
+
+# قواعد البيانات المحلية
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+
+# ملفات أخرى تحمل أسراراً
+*secret*
+*.p8
+secrets/
